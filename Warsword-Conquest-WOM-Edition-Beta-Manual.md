@@ -1,26 +1,45 @@
+# **Magic**
+
 In order to use magic in warsword you need to have at least 1 in your magic skill (or 500 renown for
 the runesmith) and you need to visit a faction which will teach the school you want to learn. Some
 factions/schools are race and gender restricted.
 
 Empire: Light, Gold, Jade, Celestial, Grey, Amethyst, Bright, Amber (Human only)
+
 Dwarf: No magic but they have the runesmith available for all dwarves (not chaos dwarves)
+
 High Elves: Qhaysh, Light, Gold, Jade, Celestial, Grey, Amethyst, Bright, Amber (High Elves only)
+
 Chaos Dwarves: Bright, Gold, Amethyst (Chaos Dwarves only)
+
 Chaos: Tzeentch, Slaanesh, Nurgle, Gold, Grey, Amethyst, Bright (Chaos only)
+
 Tomb Kings: Nehekhara, Light, Amethyst (Skeletons only)
+
 Lizardmen: Skinks are not currently available for the player
+
 Goblin: Little Waaaagh (Goblin only)
+
 Araby: Desert, light, gold, bright, celestial (Human only)
+
 Orc: Big Waaagh (Orc only)
+
 Bretonnia: Jade, Amber, Celestial (Female human only)
+
 Dark Elves: Dhar, Gold, Bright, Grey, Amethyst (Dark Elves only)
+
 Skaven: Ruin and Plague (Skaven only)
+
 Kislev: Ice (Female Human only)
 Beastmen: Wild, Amber, Grey, Tzeentch, Slaanesh, Nurgle, Amethyst (Beastmen only)
+
 Nippon: Celestial, Bright, Life, Grey (Female human only)
+
 Vampire Counts: Undeath and Dhar (Skeletons, humans and Vampires only. Only vampires can learn
 dhar)
+
 Wood Elves: Qhaysh, Light, Gold, Jade, Celestial, Grey, Amethyst, Bright, Amber (Wood Elves only)
+
 Once you have 1 in your magic skill and have visited a relevant town you will find the magic guild in
 the top menu of the town menu. There you can find the guild menu where you can learn about the
 schools you can learn, what kind of spells they have and what the lore attribute is. You will also be
@@ -39,13 +58,13 @@ Magic is disabled in sieges and sea battles due to balancing issues.
 
 # **How to use magic**
 Important keys:
-B = Scroll up spell
-V = Scroll down spell
-N = Magic information key
-M = Focus willpower
-K = Scroll up potion
-J = Scroll down potion
-H = Drink potion
+* B = Scroll up spell
+* V = Scroll down spell
+* N = Magic information key
+* M = Focus willpower
+* K = Scroll up potion
+* J = Scroll down potion
+* H = Drink potion
 
 In order to use magic you need to have the magic symbol equipped and a weapon slot left empty for
 the spells to move in and out of. You will also need to put any spell scrolls you have at the top of
