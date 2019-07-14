@@ -1,6 +1,6 @@
 # Warsword Conquest - Installation, Crash and Performance Guide
 
-Written by kevinflemming
+****Written by kevinflemming
 
 
 
