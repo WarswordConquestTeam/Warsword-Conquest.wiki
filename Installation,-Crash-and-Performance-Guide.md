@@ -16,7 +16,7 @@ Guide Sections
 * Acknowledgements
 
 
-I. Disclaimer
+## I. Disclaimer
 
 Warsword Conquest - Winds Of Magic Edition is currently a Beta release and not quite fully-functional, with issues and bugs (both large and small) scattered throughout. It has been released in this playable state, to allow players to test what is currently being worked on, and provide valuable feedback to the team for future patches and updates.
 
@@ -30,7 +30,7 @@ We have been dealing with mod issues for quite some time now, and have a fairly-
 
 It is other people’s time you are using, after all.
 
-II. General Advice
+## II. General Advice
 
 Before you send a report, make sure you have done everything correctly first, and try to be descriptive when talking about issues. But ask yourself  these questions beforehand:
 
@@ -59,7 +59,7 @@ Are there ways to avoid it, and if so, how?
 Can you circumvent the issue for now, to save constant reloading of the game? This could provide help for those with the same problems, until a fix is created if it is indeed a mod issue.
 
 Information is key to finding a cause, and it will really help in the future. Simply saying "the game crashed" and such. That tells us (and you) nothing. We end up wasting time asking the same questions over and over. It helps everybody if you make a point of taking notes where and when these things happen. This is a Beta release, after all. You would be helping the team develop the mod faster, by providing potentially valuable information.
-III. Preparation
+## III. Preparation
 
 First, make sure your system is adequate enough to run a modded Warband without performance issues. Bear in mind that Warsword Conquest is now somewhat heavier than it was before, with the addition of many new items, extra troops, improved textures, more-detailed scenes and models, and the new magic mechanic. You might experience a noticeable dip in performance or regular crashes. Don’t expect it to be exactly the same as last time, or run like “other” mods you might have played. This isn’t other mods.
 
@@ -68,7 +68,7 @@ Second, check all drivers on your system are up-to-date. I would highly-recommen
 Third, depending on certain factors (such as your specifications), it might be worth restarting your system before playing. If your PC or laptop has been on for a few hours already, chances are it might be feeling a little slow and unresponsive. A restart should help this.
 
 
-III. Installation and Warband Script Enhancer
+## III. Installation and Warband Script Enhancer
 
 Check to see you have installed the mod correctly, using the guide included in the “Documentation” folder provided in the zipped folder. Then check again, to be certain everything is in order.
 
@@ -109,7 +109,7 @@ Navigate to the Warsword Conquest folder, open the WSE folder and run the file c
 As a note, WSE is not created by the Warsword team and they can’t provide any direct support for the enhancer itself. If you have WSE-related questions, perhaps regarding functionality or operations, it’s worth heading over to the WSE forum.
 
 
-IV. WSE Issues
+## IV. WSE Issues
 
 You may come across random issues with WSE. Whether or not these possible solutions work, is entirely up to the will of the Dark Gods.
 
@@ -134,7 +134,7 @@ Add WSELoader.exe to the Steam Library, and run from there. To do this, click on
 Generally, most issues with WSE are easily-solved using one or more of these.
 
 
-V. Warband Issues
+## V. Warband Issues
 
 Now, Warband itself can be a fickle beast on the best of days and occasionally has a right temper. Do not assume straight away that your issues are caused by the mod, because in quite a few cases, it probably isn’t. You will be surprised at how often a “mod issue” is in fact just a standard Warband one.
 
@@ -161,7 +161,7 @@ There is a method to increase the amount of Virtual Memory your system has acces
 I will say that you should research this properly before even thinking about changing it. Once you’re comfortable in the knowledge of what Virtual Memory is, what it does, and what the consequences for altering it are, only then would I recommend that you change it.
 
 
-VI. Performance Hints and Tips
+## VI. Performance Hints and Tips
 
 In this section, you’ll find some helpful performance-related information. Things you can do to improve your system and the game’s performance, which in turn could  help with stability and crashes. If you are unsure of something that is added here, please take some time to research it beforehand. You don’t want to make changes unless you know exactly what you are doing!
 
@@ -247,7 +247,7 @@ Use an external program to clean your PC from ad/malware, such as AdwCleaner, to
 
 Consider upgrading your system, or purchase a new one if it’s massively out-of-date. This could well be the reason your performance is so bad.
 
-VII. Acknowledgements
+## VII. Acknowledgements
 
 Huge thanks to the Warsword Conquest team, for taking time out of their own lives to create and manage a wonderful mod, and provide a great place for the Warsword and Warhammer community to gather.
 
