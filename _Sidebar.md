@@ -5,3 +5,4 @@
 * [Performance Solutions](https://github.com/WarswordConquestTeam/Warsword-Conquest/wiki/Possible-Solutions-for-performance)
 * [Installation Performance and Crashing Guide](https://github.com/WarswordConquestTeam/Warsword-Conquest/wiki/Installation,-Crash-and-Performance-Guide)
 * [Troubles with Serial Key](https://github.com/WarswordConquestTeam/Warsword-Conquest/wiki/For-those-having-problems-with-the-game-asking-for-the-serial-key)
+* [Credits](https://github.com/WarswordConquestTeam/Warsword-Conquest/wiki/Credits)
