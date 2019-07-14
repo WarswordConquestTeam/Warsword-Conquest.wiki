@@ -28,7 +28,8 @@
 
 
 **Orc Magic:** The ultimate win more magic school. Every magic phase the game takes note of how many times your allied orcs hit their opponents and how many times your allied orcs get hit by your opponents during that phase and potentially applies a bonus for the next phase. The higher a positive number, the more bonus damage your spells will have. 3 magic missiles and a decent but unspectacular aoe means that the school can fulfill your carnage needs. Fists of gork is the best self buff out of all the schools and the ability to dispel all magic effects is priceless (unless you are fighting the dwarves).
-Goblin magic: Spells are cheaper and weaker than most others but alongside the lore attribute casters will have no shortage of mana to constantly cast them. Their only aoe is relatively weak but it is cheap with a shorter cool down time so you can cast it more often. Goblin magic can give your troops poisonous attacks and sneaky stabbin turns your archers into killing machines. Can also dispel magic although one spell only works at night. 
+
+**Goblin magic:** Spells are cheaper and weaker than most others but alongside the lore attribute casters will have no shortage of mana to constantly cast them. Their only aoe is relatively weak but it is cheap with a shorter cool down time so you can cast it more often. Goblin magic can give your troops poisonous attacks and sneaky stabbin turns your archers into killing machines. Can also dispel magic although one spell only works at night. 
 
 **Lore of ruin:** Skavens offensive school with 3 aoes and an incredibly powerful minor magic missile. Curse of the horned rat turn enemies into allied skaven and death frenzy makes your skaven hit a lot harder than normal. Howling warpgale can slow down your entire opponents army ready for your gunners to mow them down. Not much in the way of support spells although the lore attribute will help you build siege towers faster.
 
