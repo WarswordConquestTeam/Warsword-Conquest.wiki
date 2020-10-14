@@ -28,9 +28,11 @@ Marshal_157 for new models for High Elves and Dark Elves as well as other models
 
 Kraggrim for new icons on the world map.
 
-Roman/Arsakes for wizard robe models
-Bogmir for animation fix
-Tingyun and Rubik for looting fix
+Roman/Arsakes for wizard robe models.
+
+Bogmir for animation fix.
+
+Tingyun and Rubik for looting fix.
 
 
 
