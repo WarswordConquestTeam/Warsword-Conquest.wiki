@@ -8,7 +8,7 @@ Warhammer Fantasy Battle Reporter Forum for all the great Warhammer Army Books (
 
 Credit:s
 
-This is an honest and faithful attempt to list down all those who works have helped make warsword what it is over the last 8 years. If you notice that anyone that we have forgotten please contact a team member immediately. Thank you to everyone who has contributed.
+This is an honest and faithful attempt to list down all those who works have helped make warsword what it is over the last 9 years. If you notice that anyone that we have forgotten please contact a team member immediately. Thank you to everyone who has contributed.
 
 Current Warsword Conquest Team
 
