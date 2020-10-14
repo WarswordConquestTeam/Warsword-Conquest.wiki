@@ -20,8 +20,22 @@ Models and optimisation: Marshal_157
 
 Community manager: Polloio
 
+Credit for Current release:
 
-Credit for latest release: 
+Burspa for his incredible endeavour at optimising the mod on both the world map and in battles. For readding freelancer and creating the 'champion' feature where you can play as your companions. New menu in camp menu which includes new war and peace states and a modifier for AOE damage strength. He also added new music throughout the mod and a custom camera as well as other improvements throughout the mod.
+
+Marshal_157 for new models for High Elves and Dark Elves as well as other models throughout the factions and countless optimisation for models and scenes to help loading time and in game performance.
+
+Kraggrim for new icons on the world map.
+
+Roman/Arsakes for wizard robe models
+Bogmir for animation fix
+Tingyun and Rubik for looting fix
+
+
+
+
+Credit for Previous releases: 
 
 Kraggrim for a wealth of quality models including chaos (both original and ammendments of the Grim age models), chaos dwarf, beastmen, trolls, ogres, hobgoblins, chaos scenes, main menu image and many more throughout the mod. Without his time and dedication this release would not have been possible.
 
