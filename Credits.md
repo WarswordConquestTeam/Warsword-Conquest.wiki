@@ -26,13 +26,34 @@ Burspa for his incredible endeavour at optimising the mod on both the world map 
 
 Marshal_157 for new models for High Elves and Dark Elves as well as other models throughout the factions and countless optimisation for models and scenes to help loading time and in game performance.
 
-Kraggrim for new icons on the world map.
+Kraggrim for new icons on the world map and new helm models.
 
 Roman/Arsakes for wizard robe models.
 
 Bogmir for animation fix.
 
 Tingyun and Rubik for looting fix.
+
+Arsakes for Hysh effect and models
+khamukkamu for camera osp
+leonion for hotkey prisoners
+
+Music:
+antti martikainen https://anttimartikainen.com/ for music
+ben sound https://www.bensound.com/ for music
+darren curtis https://www.youtube.com/user/DesperateMeasurez for music
+Music by Emily - RollForFantasy.com
+Music: Soviet March by Shane Ivers - https://www.silvermansound.com
+When Good Prevails by Jay Man - OurMusicBox
+The Legion by Alexander Nakarada
+Title: Drums of Fury Composer: Alexander Hoff Youtube Channel: https://goo.gl/9AGRKd
+The Army of Minotaur by Makai Symphony
+The Warlock (Ikit Claw Theme - Warhammer Fan-made Music) Composed by Tyler Cunningham https://tylercunningham.bandcamp.com/
+Death Valley- Anton Shilo Music Link: https://youtu.be/zHDSWT7j8u0
+Till the Last Breath- Anton Shilo Music Link: https://youtu.be/2e5Uvdvj4Cs
+Battle Song - Anton Shilo Music Link: https://youtu.be/cuADEIdpMlE
+Hirokazu Akiyama http://www.hmix.net/
+Jalrick- for mainmenu music.
 
 
 
