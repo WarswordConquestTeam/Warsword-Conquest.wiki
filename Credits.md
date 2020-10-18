@@ -1,4 +1,4 @@
-Warsword Conquest Winds of Magic Beta
+Warsword Conquest: Freelancer Edition.
 
 
 A very BIG thank you to Games Workshop for making such a great Fantasy setting.
@@ -13,9 +13,8 @@ This is an honest and faithful attempt to list down all those who works have hel
 Current Warsword Conquest Team
 
 Mod Leader and coder: Nameless Warrior
-Coder: Gsanders
 Modeller: Kraggrim
-Models and effects: Burspa
+Models, coder and effects: Burspa
 Models and optimisation: Marshal_157
 
 Community manager: Polloio
