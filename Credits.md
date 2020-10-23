@@ -37,6 +37,8 @@ Arsakes for Hysh effect and models
 khamukkamu for camera osp
 leonion for hotkey prisoners
 
+Javi Robles- for mainmenu music.
+
 Music:
 antti martikainen https://anttimartikainen.com/ for music
 ben sound https://www.bensound.com/ for music
@@ -52,7 +54,7 @@ Death Valley- Anton Shilo Music Link: https://youtu.be/zHDSWT7j8u0
 Till the Last Breath- Anton Shilo Music Link: https://youtu.be/2e5Uvdvj4Cs
 Battle Song - Anton Shilo Music Link: https://youtu.be/cuADEIdpMlE
 Hirokazu Akiyama http://www.hmix.net/
-Jalrick- for mainmenu music.
+
 
 
 
