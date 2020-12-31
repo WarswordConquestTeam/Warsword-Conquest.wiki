@@ -28,6 +28,7 @@ Scene work: Kraggrim
 Coding: Burspa, Nameless Warrior
 
 
+
 Credits for previous releases:
 
 Burspa for his incredible endeavour at optimising the mod on both the world map and in battles. For readding freelancer and creating the 'champion' feature where you can play as your companions. New menu in camp menu which includes new war and peace states and a modifier for AOE damage strength. He also added new music throughout the mod and a custom camera as well as other improvements throughout the mod.
@@ -65,10 +66,6 @@ Battle Song - Anton Shilo Music Link: https://youtu.be/cuADEIdpMlE
 Hirokazu Akiyama http://www.hmix.net/
 
 
-
-
-
-Credit for Previous releases: 
 
 Kraggrim for a wealth of quality models including chaos (both original and ammendments of the Grim age models), chaos dwarf, beastmen, trolls, ogres, hobgoblins, chaos scenes, main menu image and many more throughout the mod. Without his time and dedication this release would not have been possible.
 
