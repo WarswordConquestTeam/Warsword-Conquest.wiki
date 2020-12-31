@@ -1,4 +1,4 @@
-Warsword Conquest: Freelancer Edition.
+Warsword Conquest: Dungeons Edition.
 
 
 A very BIG thank you to Games Workshop for making such a great Fantasy setting.
@@ -20,6 +20,15 @@ Models and optimisation: Marshal_157
 Community manager: Polloio
 
 Credit for Current release:
+
+Kazad Ai-Menu LOTR OSP for Khazad scene and some dungeon rooms
+
+Dungeons:
+Scene work: Kraggrim
+Coding: Burspa, Nameless Warrior
+
+
+Credits for previous releases:
 
 Burspa for his incredible endeavour at optimising the mod on both the world map and in battles. For readding freelancer and creating the 'champion' feature where you can play as your companions. New menu in camp menu which includes new war and peace states and a modifier for AOE damage strength. He also added new music throughout the mod and a custom camera as well as other improvements throughout the mod.
 
